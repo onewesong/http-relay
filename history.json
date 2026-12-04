@@ -3,7 +3,7 @@
   "source": "github-stargazers-history-api",
   "metric": "cumulative-stars-added",
   "trackingSince": "2026-03-01",
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-04",
   "currentStarCount": 59,
   "points": [
     [
@@ -1112,6 +1112,14 @@
     ],
     [
       "2026-12-02",
+      59
+    ],
+    [
+      "2026-12-03",
+      59
+    ],
+    [
+      "2026-12-04",
       59
     ]
   ]
